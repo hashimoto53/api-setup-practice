@@ -3,7 +3,12 @@
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Route;
 
-/*
+// http://localhost/api/hello にGETリクエストが来たときの処理
+Route::get('/hello', function () {
+    return response()->json([
+        'message' => 'Hello, API!'
+    ]);
+});/*
 |--------------------------------------------------------------------------
 | API Routes
 |--------------------------------------------------------------------------
